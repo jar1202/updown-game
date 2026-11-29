@@ -1,0 +1,83 @@
+body {
+    background-color: #0F172A;
+    text-align: center;
+}
+
+h1 {
+    color: #F1F5F9;
+    font-size: 40pt;
+    height: 2cm;
+    margin: 2cm;
+}
+
+p {
+    color: #94A3B8;
+    font-size: 15pt;
+    height: 6cm;
+}
+
+button {
+    color: #ffffff;
+    background-color: #6ddd51;
+    border-radius: 15%;
+    font-size: 30pt;
+}
+
+
+#gameArea {
+    display: none;
+}
+
+
+#guessInput {
+    width: 300px;
+    height: 50px;
+    font-size: 24px;
+    margin: 1cm;
+}
+
+#gameArea h2 {
+    color: #ffffff;
+    font-size: 40px;
+    margin: 2cm;
+}
+
+
+
+#gameArea p {
+    height: 2cm;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+    }
+
+    .gameCard {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #guessInput {
+        width: 75%;
+        max-width: 300px;
+        box-sizing: border-box;
+    }
+
+    #gameArea h2 {
+        font-size: 24px;
+        white-space: nowrap;
+    }
+
+    #guessButton,
+    #restartButton {
+        min-height: 45px;
+        padding: 10px 20px;
+        font-size: 16px;
+    }
+
+    #guessInput {
+        margin-bottom: 10px;
+    }
+
+}
